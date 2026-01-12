@@ -35,7 +35,17 @@ const StyledHeading = styled.h2<{
   $weight: "normal" | "medium" | "semibold" | "bold";
 }>`
   font-family: ${({ theme }) => theme.fonts.primary};
-  font-size: ${({ theme, $size }) => theme.fontSizes[$size]};
+  font-size: ${({ theme, $size }) => {
+    const sizeMap: Record<typeof $size, string> = {
+      sm: theme.typography.primary.s.fontSize,
+      md: theme.typography.primary.m.fontSize,
+      lg: theme.typography.primary.l.fontSize,
+      xl: theme.typography.primary.xl.fontSize,
+      "2xl": theme.typography.primary.xl.fontSize,
+      "3xl": theme.typography.primary.xl.fontSize,
+    };
+    return sizeMap[$size];
+  }};
   font-weight: ${({ theme, $weight }) => theme.fontWeights[$weight]};
   line-height: ${({ theme }) => theme.typography.lineHeights.tight};
   color: ${({ theme }) => theme.palette.text};

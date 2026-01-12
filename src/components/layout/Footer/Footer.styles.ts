@@ -28,7 +28,7 @@ export const FooterContainer = styled.footer`
     padding: 2rem 1rem 1rem;
     overflow-x: hidden;
 
-    min-height: 56dvh;
+    min-height: 59dvh;
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
   }
@@ -37,7 +37,7 @@ export const FooterContainer = styled.footer`
     padding: 1.5rem 0.875rem 0.875rem;
     overflow-x: hidden;
 
-    min-height: 56dvh;
+    min-height: 57dvh;
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
   }

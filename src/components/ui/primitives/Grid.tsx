@@ -4,7 +4,7 @@ import styled from "styled-components";
 
 interface GridProps {
   $columns?: number | string;
-  $gap?: keyof typeof import("@/types/theme").lightTheme.spacing;
+  $gap?: keyof typeof import("@/styles/Theme").lightTheme.spacing;
   $minItemWidth?: string;
 }
 

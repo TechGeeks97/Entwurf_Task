@@ -58,7 +58,7 @@ export const PaginationButton = styled.button.withConfig({
   @media (max-width: ${({ theme }) => theme.breakpoints.mobile}) {
     width: 36px;
     height: 36px;
-    font-size: ${({ theme }) => theme.typography.fontSizes.xs};
+    font-size: ${({ theme }) => theme.typography.quinary.xs.fontSize};
   }
 `;
 

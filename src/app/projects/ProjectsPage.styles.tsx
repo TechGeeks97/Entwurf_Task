@@ -14,13 +14,13 @@ export const ProjectsContainer = styled(Container)`
 `;
 
 export const PageTitle = styled.h1`
-  font-size: ${({ theme }) => theme.typography.fontSizes["4xl"]};
+  font-size: ${({ theme }) => theme.typography.primary.xl.fontSize};
   font-weight: ${({ theme }) => theme.fontWeights.bold};
   color: ${({ theme }) => theme.palette.text};
   margin-bottom: ${({ theme }) => theme.spacing.xxl};
 
   @media (max-width: ${({ theme }) => theme.breakpoints.mobile}) {
-    font-size: ${({ theme }) => theme.typography.fontSizes["2xl"]};
+    font-size: ${({ theme }) => theme.typography.primary.l.fontSize};
     margin-bottom: ${({ theme }) => theme.spacing.xl};
   }
 `;

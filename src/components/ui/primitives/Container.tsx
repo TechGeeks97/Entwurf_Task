@@ -4,7 +4,7 @@ import styled from "styled-components";
 
 interface ContainerProps {
   $maxWidth?: string;
-  $padding?: keyof typeof import("@/types/theme").lightTheme.spacing | "container";
+  $padding?: keyof typeof import("@/styles/Theme").lightTheme.spacing | "container";
 }
 
 export const Container = styled.div<ContainerProps>`

@@ -1,8 +1,9 @@
 "use client";
 
-import React, { createContext, useContext, useState, useEffect } from "react";
+import React, { createContext, useContext, useState } from "react";
 import { ThemeProvider as StyledThemeProvider } from "styled-components";
-import { Theme, lightTheme, darkTheme } from "@/types/theme";
+import { Theme } from "@/types/Theme";
+import { lightTheme, darkTheme } from "@/styles/Theme";
 
 interface ThemeContextType {
   theme: Theme;

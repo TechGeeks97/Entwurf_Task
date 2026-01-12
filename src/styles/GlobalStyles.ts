@@ -127,33 +127,33 @@ export const GlobalStyles = createGlobalStyle`
   }
 
   h1 {
-    font-size: ${({ theme }) => theme.fontSizes["3xl"]};
+    font-size: ${({ theme }) => theme.typography.primary.xl.fontSize};
   }
 
   h2 {
-    font-size: ${({ theme }) => theme.fontSizes["2xl"]};
+    font-size: ${({ theme }) => theme.typography.secondary.xl.fontSize};
   }
 
   h3 {
-    font-size: ${({ theme }) => theme.fontSizes.xl};
+    font-size: ${({ theme }) => theme.typography.primary.l.fontSize};
   }
 
   h4 {
-    font-size: ${({ theme }) => theme.fontSizes.lg};
+    font-size: ${({ theme }) => theme.typography.primary.m.fontSize};
   }
 
   h5 {
-    font-size: ${({ theme }) => theme.fontSizes.md};
+    font-size: ${({ theme }) => theme.typography.secondary.m.fontSize};
   }
 
   h6 {
-    font-size: ${({ theme }) => theme.fontSizes.sm};
+    font-size: ${({ theme }) => theme.typography.quinary.m.fontSize};
   }
 
   /* ==================== Paragraphs & Body Text ==================== */
   p {
     font-family: ${({ theme }) => theme.fonts.secondary};
-    font-size: ${({ theme }) => theme.fontSizes.md};
+    font-size: ${({ theme }) => theme.typography.bodycopy.regular.m.fontSize};
     font-weight: ${({ theme }) => theme.fontWeights.normal};
     line-height: ${({ theme }) => theme.typography.lineHeights.normal};
     color: ${({ theme }) => theme.palette.text};

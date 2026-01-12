@@ -6,7 +6,7 @@ interface FlexProps {
   $direction?: "row" | "column";
   $align?: "flex-start" | "flex-end" | "center" | "stretch" | "baseline";
   $justify?: "flex-start" | "flex-end" | "center" | "space-between" | "space-around" | "space-evenly";
-  $gap?: keyof typeof import("@/types/theme").lightTheme.spacing;
+  $gap?: keyof typeof import("@/styles/Theme").lightTheme.spacing;
   $wrap?: boolean;
 }
 

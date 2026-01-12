@@ -187,7 +187,7 @@ export const CardContent = styled.div`
 
 export const ProjectTitle = styled.h3`
 font-family: ${({ theme }) => theme.fonts.primary};
-  font-size: ${({ theme }) => theme.typography.fontSizes.lg};
+  font-size: ${({ theme }) => theme.typography.quinary.l.fontSize};
   font-weight: ${({ theme }) => theme.fontWeights.semibold};
   color: ${({ theme }) => theme.palette.white};
   margin: 0;
@@ -202,7 +202,7 @@ font-family: ${({ theme }) => theme.fonts.primary};
 
 export const ClientName = styled.p`
   font-family: ${({ theme }) => theme.fonts.primary};
-  font-size: ${({ theme }) => theme.typography.fontSizes.xs};
+  font-size: ${({ theme }) => theme.typography.quinary.xs.fontSize};
   color: ${({ theme }) => theme.palette.white};
   text-transform: uppercase;
   letter-spacing: 0.05em;

@@ -20,7 +20,7 @@ const secondaryStyles = css`
 
 export const ButtonContainer = styled.button<ButtonContainerProps>`
   padding: ${({ theme }) => `${theme.spacing.md} ${theme.spacing.xl}`};
-  font-size: ${({ theme }) => theme.typography.fontSizes.lg};
+  font-size: ${({ theme }) => theme.typography.button.xl.fontSize};
   font-weight: ${({ theme }) => theme.fontWeights.medium};
   border-radius: ${({ theme }) => theme.borderRadius.md};
   border: 1px solid;

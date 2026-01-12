@@ -27,7 +27,17 @@ const StyledParagraph = styled.p<{
   $weight: "normal" | "medium" | "semibold" | "bold";
 }>`
   font-family: ${({ theme }) => theme.fonts.secondary};
-  font-size: ${({ theme, $size }) => theme.fontSizes[$size]};
+  font-size: ${({ theme, $size }) => {
+    const sizeMap: Record<typeof $size, string> = {
+      sm: theme.typography.bodycopy.regular.s.fontSize,
+      md: theme.typography.bodycopy.regular.m.fontSize,
+      lg: theme.typography.bodycopy.regular.l.fontSize,
+      xl: theme.typography.bodycopy.regular.xl.fontSize,
+      "2xl": theme.typography.bodycopy.large.xl.fontSize,
+      "3xl": theme.typography.secondary.l.fontSize,
+    };
+    return sizeMap[$size];
+  }};
   font-weight: ${({ theme, $weight }) => theme.fontWeights[$weight]};
   line-height: ${({ theme }) => theme.typography.lineHeights.normal};
   color: ${({ theme }) => theme.palette.text};
