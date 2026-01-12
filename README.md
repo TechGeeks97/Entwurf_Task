@@ -1,8 +1,3 @@
-Absolutely! Let’s make your README **sound natural, simple, and human-written**, while keeping all the important info. I’ll remove overly formal/technical wording, shorten long sentences, and make it **friendly and readable**.
-
-Here’s the **simplified, human-friendly version**:
-
----
 
 # TRX Portfolio – Creative Brand Marketing Site
 
@@ -71,11 +66,13 @@ The site has:
 
 ## Components & Architecture
 
-* Reusable: `Card`, `Button`, `Dropdown`, `Pagination`, `Layout`, `Box`, `Flex`, `Grid`
+* **Reusable UI Components**: `Button`, `Dropdown`, `Pagination`, `Input`, `Icon`, `EmptyState`, `Container` (layout primitive)
+* **Layout Components**: `Layout`, `Navbar`, `Footer`
+* **Feature Components**: `Card`, `RelatedProjects`, `HomePageContent`
 * Organized by feature: `features/projects`, `components/ui`, `hooks`, `lib`, `utils`
 * Typed with TypeScript for safety
 * Styled with **Styled Components**
-* Theme file defines colors, typography, spacing, and breakpoints
+* Theme system with separated types (`types/Theme.ts`) and implementation (`styles/Theme.ts`)
 
 > Dark/light mode toggle is implemented but currently **commented out** due to a bug. The theme setup is ready to use when fixed.
 
