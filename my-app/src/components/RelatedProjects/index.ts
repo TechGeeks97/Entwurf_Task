@@ -1,0 +1,2 @@
+export { RelatedProjects } from "./RelatedProjects";
+
